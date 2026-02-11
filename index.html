@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>HIHIHIHI</title>
+</head>
+<body>
+    <div class="bg">
+        <img src="overlay.png" class="hearts">
+        <div class="prompt" id="1">
+            <div class="inner">
+                <h2>Dear Madzia, I love you so dearly every hour of the day and night. You make me so happy all the time, even when we are not hanging out and I can't imagine my life without you anymore...</h2>
+                <h1>Would you please be my Valentine?</h1>
+                <div class="buttons">
+                    <button class="yes" onclick="play()">YES</button>
+                    <button class="no" onclick="rip()">NO</button>
+                </div>
+            </div>
+        </div>
+        <div class="prompt" id="2" style="display: none;">
+            <div class="inner">
+                <h1>YEYYYYYY THANK YOUUUU</h1>
+                <h2>MWAH MWAH MWAH MWAH</h2>
+                <img src="roses.png" width="300px" height="300px" class="roses">
+            </div>
+        </div>
+    </div>
+
+    <audio controls class="audio">
+        <source src="yipi.mp3" type="audio/mpeg">
+    </audio>
+    <script src="index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</body>
+</html>
